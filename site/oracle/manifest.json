@@ -1,266 +1,266 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26 16:32 UTC",
+  "generated_at": "2026-12-02 01:27 UTC",
   "algorithm": "sha256",
   "files": {
     "oracle/dams/sidi-salem.json": {
-      "sha256": "6ed0db8d74f119a601d3d1ab3962d0e3a1078c03a15a7b9658884505caf62547",
+      "sha256": "23d139a5f9f7c8b012ca020dbd6b10d758b72bb471a5d8645de7df5f583dd47c",
       "type": "dam-history"
     },
     "oracle/dams/sidi-el-barrak.json": {
-      "sha256": "014ea69218c8ddc91894dad093ebdb93efa8a54e5ee715066460e157df055779",
+      "sha256": "0e9b315bc11832ffdf89842b1f1fdbb9e7e281841e10c7f7c4037d73369b71c9",
       "type": "dam-history"
     },
     "oracle/dams/sejnane.json": {
-      "sha256": "fd8bf0378d4e4c80b297819c5315fbf6a27eb47ac51e5b0c1ef08fdfa1514cc2",
+      "sha256": "49175491e9c0397d6125b43b82b23d2a0ccc6584bbe13d5118ea8f8333df9d88",
       "type": "dam-history"
     },
     "oracle/dams/joumine.json": {
-      "sha256": "2fbf077a1a339c2470023690e8b628c90015f9499c99a5c88fa04ba62d249720",
+      "sha256": "ca4cbbfebe8389f803b8318cdd11c4e772d05fb203101b7bb01b11f9d38bcd45",
       "type": "dam-history"
     },
     "oracle/dams/ghezala.json": {
-      "sha256": "9a1abea88aee0a1f2adc6592a4736d727afc8a2871883d6ab3ce786374f05976",
+      "sha256": "02f572a92ca61d3b725fb690139c4b45878c7796426e1c4594fc1cc022559a8c",
       "type": "dam-history"
     },
     "oracle/dams/zerga.json": {
-      "sha256": "ee4fd538b4432fb8c610f51ce6504f07ccd7f7e9fa35f16992e5d5a84261c634",
+      "sha256": "0796d242825b63727a0b5a945e109390f4626818403a7ef554992fa6dec47056",
       "type": "dam-history"
     },
     "oracle/dams/kasseb.json": {
-      "sha256": "a201cc47263724c74281a4c3824fc5328efe1bf91b7e8afc8e27b20a8960f12c",
+      "sha256": "54c8ac3f15a2c960f9361fb51ad8945192aa865d001938e16cd6052a44264bb3",
       "type": "dam-history"
     },
     "oracle/dams/beni-mtir.json": {
-      "sha256": "4cca68fdf7c23ce6e6a6c19aa4403fa2c9ad978be322026234fcf6a80057f61e",
+      "sha256": "91ef09a8a3a244cf871d69f1ba4b2df798a8a17fbe3838bbeef77c1cdaa101ed",
       "type": "dam-history"
     },
     "oracle/dams/bou-heurtma.json": {
-      "sha256": "af421aec98fe7a7af4d13fbc2429fa1f28befa5acff47b5c96c993e850b19524",
+      "sha256": "b7b2524d717e7cf4e1cb2fb942110b3fbb770aeb7aa79c4e5bfb15c32e1eb44e",
       "type": "dam-history"
     },
     "oracle/dams/barbara.json": {
-      "sha256": "0dd2adf15c785b5811453dbcb432906f3ed499b3ed177fac56fdee50612ffafc",
+      "sha256": "104e0da7aa6d366656de8e9e59037c4524ee1f42ad57a7595e385ed3ae8d3d65",
       "type": "dam-history"
     },
     "oracle/dams/mellegue.json": {
-      "sha256": "63216abbbd86face1be0fbb794c7d3dcc71c8514c22ecc6af50da3b457437655",
+      "sha256": "7c6577eae7579e5830725c67947f8a9d28f7129b7bce66e98c26367327645ccd",
       "type": "dam-history"
     },
     "oracle/dams/sarrat.json": {
-      "sha256": "ad612532e7555e0798feddc9d44b8cf84a33bc8a924cecb4f7556aaecf9e3894",
+      "sha256": "ea4dc018c3d94463c0691b05ce64a6824b38d7c75c1137e2d6aaae54528c5d2b",
       "type": "dam-history"
     },
     "oracle/dams/siliana.json": {
-      "sha256": "ad1b53ea58f90bf0c474f226b636ecaebb332410a63de3c92b291644013e0e63",
+      "sha256": "ac658d0756fd95aa45f3ebf808f0b3d3c77ac4336a37f346910e7f1d84393bdc",
       "type": "dam-history"
     },
     "oracle/dams/lakhmess.json": {
-      "sha256": "2f74e78214c536c675b92e47b19b04b0bee6da59455cc76c913c83fabecb678d",
+      "sha256": "8c34ec0800046791a4cbd470070fef03a34270406b6d9bb6b83b6bb91eca5255",
       "type": "dam-history"
     },
     "oracle/dams/rmil.json": {
-      "sha256": "94ee9942d1fea0aa1da5c78b3685c98111b0db7a7a675b7a0f900a9b021909c7",
+      "sha256": "333c23728004f04e8821b39a4aa965dd0b3373f27424094f5db87fe6ed09adb2",
       "type": "dam-history"
     },
     "oracle/dams/bir-mcherga.json": {
-      "sha256": "ad2d09e538932b08fcf03ec0d8e4283b814b959ad6c4e4053cfd603406c1a501",
+      "sha256": "68b65fffb51500b154d7740ef164b2e43f45a1961d18d47090da43c3585fda76",
       "type": "dam-history"
     },
     "oracle/dams/el-aroussia.json": {
-      "sha256": "b8bbe64a121b3e1547a1618f782f75291d41434df56d7475fd910d0c72874e7d",
+      "sha256": "341f720ec5cdb49d8f0ab2fb27c3a87241c2f56c3e0edba6c2c84c4d4749e061",
       "type": "dam-history"
     },
     "oracle/dams/el-houareb.json": {
-      "sha256": "7f4b3473c740503f8b6e12ed530b7cf90a0ce9f13e1e3872f5cda604ab786721",
+      "sha256": "839c814f77f9f86e8863889950c805e1c38776647fd8f48d1897078b8f5a716a",
       "type": "dam-history"
     },
     "oracle/dams/nebhana.json": {
-      "sha256": "6a40faee42938cf3ad269899dbbda39f8e4a27134c0951fa41f73409adaea6c3",
+      "sha256": "6e2c4c19a6cf8931e3d6bffb12b749fd2c082c2faec8475bd8879154ffcc363f",
       "type": "dam-history"
     },
     "oracle/dams/sidi-saad.json": {
-      "sha256": "48dd550d8bd5188b1fd19323b5cceaa258850a8ffc2093ae697782fc78123a1b",
+      "sha256": "cbe443184a68ed912cb85562e6680da64cd3565b2fb26749872b722708bfd271",
       "type": "dam-history"
     },
     "oracle/dams/chiba.json": {
-      "sha256": "32165d1ac7d166fc8f301e16c7123efa97279f377e7d37a1dcd283a3c93eb961",
+      "sha256": "4b4b46fafacc0780f84457ffab59683c56ae699fe5357c41a0bb8c97dfea3cbb",
       "type": "dam-history"
     },
     "oracle/dams/masri.json": {
-      "sha256": "9f3c8f55a4722099d4a93dd77d407fcb493b5c15762fa74cd9f61ce7d869a482",
+      "sha256": "8b3a9dde3c83d08b043b932af9eb177aea182d1f3c9642b9067154eab96d6109",
       "type": "dam-history"
     },
     "oracle/dams/lebna.json": {
-      "sha256": "0352f34c1bbdf350a67d7302667dff9cbb9b1ee2a7472a65db63285ff1c8f1a9",
+      "sha256": "f30256b4b190421f15a9fb6428aa7096c9f4c465764bbf7affbd30fbb0479d96",
       "type": "dam-history"
     },
     "oracle/dams/abid.json": {
-      "sha256": "b7d5a94b59e80c98933529d921eb28759ab89627fed3064508ce72ef9b3ce33e",
+      "sha256": "be8029a3c5af55ea95ebe189e71edcbb80560a3e02dc3c31da616f103e8b47f2",
       "type": "dam-history"
     },
     "oracle/dams/tessa.json": {
-      "sha256": "0c456dac4ed557a3e991481dd1135b3fd71a806a57d9b5b4abded6d36fae46ff",
+      "sha256": "d26758b2349eaa07dc8f69183328c1b014dc2fcd0b02f7178a2feb6ab204d1e5",
       "type": "dam-history"
     },
     "oracle/dams/ziatine.json": {
-      "sha256": "4d79be395b8485cc67ee62b921f53f1c5237f122bdf425a7c3415bdeb5c85a14",
+      "sha256": "f22720b1fe148aaa712bfd5030145c3d80f99e57eb0d9c3f361f9311388c5efd",
       "type": "dam-history"
     },
     "oracle/dams/gamgoum.json": {
-      "sha256": "3cefe248d4cbee08d792dc7157ead7d5ea464e71ed0d9f576f07ffd56148646b",
+      "sha256": "6f88d07d57f3a715b6bea36879b0872822a4d56e82575b14d32d0b3917966985",
       "type": "dam-history"
     },
     "oracle/dams/moula.json": {
-      "sha256": "4ccbc81bf613908690a05cfeabceb078f10adcd23cd06648175867146b463e99",
+      "sha256": "47bee44e99cd04cdd0a865f1d5c138a3a227d2f6b9395c7015588179212b6c5f",
       "type": "dam-history"
     },
     "oracle/dams/melah.json": {
-      "sha256": "8f7c17476c84e35668828d6bd28d3c9f52f37bbc71ec7840d3511ff73b490736",
+      "sha256": "db6afaaddd7ed3ca62cf740591760e23ae05eac6558558110db567fee7209eab",
       "type": "dam-history"
     },
     "oracle/dams/harka.json": {
-      "sha256": "23eacaf5250c3f74a521226d26218d3142d96936d2f3c282bd585e97fbedab23",
+      "sha256": "b113393335ca2b8e0c6d8e8265db6b8d9614d5c5939bafac80b757bad4208f24",
       "type": "dam-history"
     },
     "oracle/dams/bou-hertma-lower.json": {
-      "sha256": "94e5db48c39f6fc66f01e83c52228998ba027630edc79fa92aca7e1a5d2f81ab",
+      "sha256": "4948005e9b48efe305ef3bb1c8a68a0572bc800536093dfd65eee4dee5d87c25",
       "type": "dam-history"
     },
     "oracle/dams/kebir.json": {
-      "sha256": "0c7f49d867b859c2075e3e55157c6abf86d556ab051838656a204de569680da1",
+      "sha256": "b3e451708fda1ca67374a2d6a35bfde0ee69acc5b1d89da9043e3d3e2c3b5f74",
       "type": "dam-history"
     },
     "oracle/dams/douimis.json": {
-      "sha256": "8b7f0e881d4e27af90b64f177b744d6058d95db058c90acbbe6fb766860fe7cd",
+      "sha256": "7a3f080f7fa5060cf0cc13e88362964ac7581618a9c1ecc8662f72b7bef1515f",
       "type": "dam-history"
     },
     "oracle/dams/el-breck.json": {
-      "sha256": "360f35556d5c438327cf39395c4e9c7f01961edf3c4fa9b305bac21f5bb3ebe0",
+      "sha256": "47e2b5aba634766c611aaa9b051a78ce1789b41871e484d0b16cb8d65e4cff3f",
       "type": "dam-history"
     },
     "oracle/dams/sidi-abdelmoumen.json": {
-      "sha256": "0567a38ec81917a3d8678ea509c7499cbf107aae484c0e74c82cd0250a10aa7f",
+      "sha256": "9086758c0b114c3414422a966eaa9becc1c1451758d2d7db74e6eaad29668192",
       "type": "dam-history"
     },
     "oracle/dams/rmel.json": {
-      "sha256": "133750ebc37748ea0fc8e90c5a5f19b5345ea428bd46ac1fe9bf999b8ef84168",
+      "sha256": "2d28c2eddcfa6d8e9990c715f68343beec4d403f092bb2f4c199f75697eb4822",
       "type": "dam-history"
     },
     "oracle/dams/el-abid.json": {
-      "sha256": "396b718cf56c57e7d3f72b1aa9911a0a034638698878b8f778b2d16b128dddf8",
+      "sha256": "b78346417ed88fcf5fb8091e62be76964b77045471cdc3993c3abe133b8b6459",
       "type": "dam-history"
     },
     "oracle/governorates/tunis.json": {
-      "sha256": "88f156c4a89c1c4d20131a1cebc1af5b21e3fef32f703bc6d6c8da4cf04594d9",
+      "sha256": "f36b4531ef4fb286dca6008e42e7c8d9adaa00a76accb33cf3059b8e26e2b099",
       "type": "governorate-history"
     },
     "oracle/governorates/ariana.json": {
-      "sha256": "c16a94f2a8618565a0dcf454f0e92ae7a490563a95a3dc099d74f4d2d33d08a9",
+      "sha256": "f12056f4310dae1ffaec28ddc5b1f109bf3b7dc73a545fbb0f7e954346072105",
       "type": "governorate-history"
     },
     "oracle/governorates/ben-arous.json": {
-      "sha256": "5369324a90e390956e7899310cc4daba8635281820211cf31faddcdb25d113af",
+      "sha256": "3c129073d708ac882afd1614399b5cfa4a8a94aee82949664910d05e9278f03b",
       "type": "governorate-history"
     },
     "oracle/governorates/manouba.json": {
-      "sha256": "12c8c6e85caf428242a07321c17fd9833344f8a372aaf19c2ce0f76cd7e79ed1",
+      "sha256": "4f882f06fee709c2b85019c864768cbd3cbe615b4ecbf59f87285e456d4f08c6",
       "type": "governorate-history"
     },
     "oracle/governorates/nabeul.json": {
-      "sha256": "428db996da7d2b1955bed781949d9c94366ce9d5ff7a76c5652b097564697a61",
+      "sha256": "1d6195afd501b291526310c6395c38f34da275b1a2237f046f815a9cb2ac571e",
       "type": "governorate-history"
     },
     "oracle/governorates/zaghouan.json": {
-      "sha256": "6ae836515b8c9e76a217a85b20ddcebe74cefae5d4b0c0015f5ae92ff7927e9d",
+      "sha256": "caa00b720f8a7a651b849288daf42a4756f244b1d1d2bd9b948b5f01fbc1fba0",
       "type": "governorate-history"
     },
     "oracle/governorates/bizerte.json": {
-      "sha256": "5a374ee4df983a18a7a836572d1a42ec9916593920fa8ba457d66e45c01b5a68",
+      "sha256": "8a8ca516acff1c5b25b3d6d4cf901ecb622f71cf7ff6837b225d81e839dc0b95",
       "type": "governorate-history"
     },
     "oracle/governorates/beja.json": {
-      "sha256": "4570f5ad6d55138d3ebae42e3f9cfa7ee08e5f615f7d2a247f6a9d8f97ff6377",
+      "sha256": "96f2f31435b36b0f8331955fbd5b82a1a7f6c26ee9881d3d59abd24dd744465c",
       "type": "governorate-history"
     },
     "oracle/governorates/jendouba.json": {
-      "sha256": "96f7700b58b3aeb682ea5b88b7241fd6b448bd855ccea35603f6525d6c3c5679",
+      "sha256": "166beb2e319046ab9d60640f00ae7fa696443b8199dfe02364364b5a01d767b6",
       "type": "governorate-history"
     },
     "oracle/governorates/kef.json": {
-      "sha256": "1dc98f47490ddee1162eaef69100bb12725a26b033de6a3dc7a381f8e6df571b",
+      "sha256": "bf170e07c05825582b74a6de006bf3dccb07971cba805843be65e08839610f0d",
       "type": "governorate-history"
     },
     "oracle/governorates/siliana.json": {
-      "sha256": "08c41b733949c080fc568c3fa1f650e9f845d110fc825d6afaa46f1d5885a659",
+      "sha256": "6ce823eca9969f528bcba52319dc2458fb669867ee1cc96c73fd33390fbc69ff",
       "type": "governorate-history"
     },
     "oracle/governorates/sousse.json": {
-      "sha256": "b0049ae16787e4142bf1c080c07aa533409164bbeb9e58d4756482e9f1dd15a5",
+      "sha256": "12541a28474045e32ac226bef4cbc5b4d87c3c6e532a6c5fe74d32f111f7af6a",
       "type": "governorate-history"
     },
     "oracle/governorates/monastir.json": {
-      "sha256": "7a549bb2f27253b6bc0b26ade9c7d33168c931c84644ce1f8a624f9889b0e8c1",
+      "sha256": "6771a3b571b8f7786b0deb82068f082a817cfe5cc1469b0c194591d3ef5dae26",
       "type": "governorate-history"
     },
     "oracle/governorates/mahdia.json": {
-      "sha256": "8b898257bd3762dc28ef7af9ecbaac19e879127c10da125a3770c6abdfa3f31e",
+      "sha256": "ef724dd9122e91d3d5e2c85dd0a6728a0c552001ea7d9f8a4b487ab550a32d28",
       "type": "governorate-history"
     },
     "oracle/governorates/sfax.json": {
-      "sha256": "de5cf15b9d68f9313110703fe339ce7959d68ffcfd409f14fe6b52384a5ee2ef",
+      "sha256": "b138470c1cfe85df7afb9735d57e22dc7336750ff2f2afb280a957775c730783",
       "type": "governorate-history"
     },
     "oracle/governorates/kairouan.json": {
-      "sha256": "4ee5dfc57ed994afe2d44392e82d6baeba1e71ce44c8fd15bb558d6b8e8a4ecb",
+      "sha256": "995194cc2728b9beff2deec438663eca661f11bbfd6fd3656a7bbba78c382474",
       "type": "governorate-history"
     },
     "oracle/governorates/kasserine.json": {
-      "sha256": "182c460c742de1ea26081d53787a0052332515c93f42f459fee176be799b1672",
+      "sha256": "d3797bc3c41261c9e9d4c857495eb4356506fc85891acfe143d35340ed1d200f",
       "type": "governorate-history"
     },
     "oracle/governorates/sidi-bouzid.json": {
-      "sha256": "eaa39fd5b76f55d4eba464618c49fea68cc5df5cdc5f70386059674c62ff6e97",
+      "sha256": "47c56156d336a17b1614900fd21fa67e5e573e25472ce5292624fe6c10da5cf5",
       "type": "governorate-history"
     },
     "oracle/governorates/gabes.json": {
-      "sha256": "5aedd7be049b58b413c4cec7f4e7a4568c671d221afb71fc69671c9885bee690",
+      "sha256": "08cc7ea8ae0573bed01c1f84976e9704f8f73e5dfd0bee92ab6ee94c12f55b5f",
       "type": "governorate-history"
     },
     "oracle/governorates/medenine.json": {
-      "sha256": "4f695c39d7d5e6f6734cc1578cb529d006fef6e208daa6cfffef1df2f1f4ccb5",
+      "sha256": "cbafd7eec9033d31c6bec92460fa9013e7c58a438567f7431909e4c318154e4f",
       "type": "governorate-history"
     },
     "oracle/governorates/tataouine.json": {
-      "sha256": "f3bee264ba4fa06ce37449bf046ab21e0c62579957cc81b0d4adc39dfa11b8e0",
+      "sha256": "ec520d7bd2d1fcfd1301d7740c6b0a8152188654d3d3cd2f33dbe9be7a120125",
       "type": "governorate-history"
     },
     "oracle/governorates/gafsa.json": {
-      "sha256": "52676f7aeab407c6dd0f653e971c5a5547df0d22d42628298e66c0bacbaae20a",
+      "sha256": "f287b21b3d13e5afd052ce6241d03ebf36041333585a542120665c51da7a456a",
       "type": "governorate-history"
     },
     "oracle/governorates/tozeur.json": {
-      "sha256": "9260867cce323ee5c1df985b9af462b28b1cd71897fe04fe1d574f4bbe42912f",
+      "sha256": "eb75080e03aa3292db67f186c65b9d76506787eedf243f5b948de6daee59769f",
       "type": "governorate-history"
     },
     "oracle/governorates/kebili.json": {
-      "sha256": "2e8e0ce54a5940d32dd310640b9de1faaae6f6be2ae1d540d7413664282ef4a4",
+      "sha256": "2fbd0ab2cb46f614994d189a1926c84f6f6b605d430a162b9262780a74807db5",
       "type": "governorate-history"
     },
     "oracle/anomalies.json": {
-      "sha256": "e79b1f4412e03afef6d944387fb0bd81ad8f015ff7acd6f8754605aa01ca547c",
+      "sha256": "cc34e58593d34f128526a71cae7092123b26d915be2501c73017b92e53170e38",
       "type": "anomalies-snapshot"
     },
     "oracle/monthly.json": {
-      "sha256": "6f35c7a26bcbb1d1a95dfeb345ad3daae3b77448d86c69086809c53bbc3c2a27",
+      "sha256": "081f94cd75595477cfe8a8e63043518d77310c2a071776c76bd3b8e1b2e4c3bc",
       "type": "monthly-aggregate"
     },
     "oracle/latest.json": {
-      "sha256": "7dc10535f120a962ff7ccc93215875469c63a970bd41938ad044bcb3fc3efe7b",
+      "sha256": "f858675636e3f81a2bbc9417b9dad0f108db9aa3d8263f5121b6b56f2ea75320",
       "type": "latest-summary"
     },
     "oracle/index.json": {
-      "sha256": "583e9470363e960452be5c14dd37f2edb13052783bdc21e65da6a12eb09a7be0",
+      "sha256": "9283c4a8deac52f047ff80ca6ab5cfdaf4507491752668f401fd71eb74e2c8df",
       "type": "index"
     }
   }

@@ -8,7 +8,7 @@
   "capacity_hm3": 555,
   "ndwi_threshold": 0.05,
   "historical_avg_km2": 28.8,
-  "effective_baseline_km2": 15.03,
+  "effective_baseline_km2": 14.3,
   "baseline_source": "rolling-monthly",
   "readings": [
     {
@@ -1198,6 +1198,15 @@
       "confidence": null,
       "pct_of_avg": null,
       "scene_id": "S2C_32SNF_20261123_0_L2A"
+    },
+    {
+      "date": "2026-12-02",
+      "surface_area_km2": null,
+      "surface_area_mndwi_km2": null,
+      "cloud_pct": 51.6,
+      "confidence": null,
+      "pct_of_avg": null,
+      "scene_id": "S2C_32SNF_20261123_0_L2A"
     }
   ],
   "monthly_medians_km2": {
@@ -1317,5 +1326,5 @@
     "2026-10": 18.081,
     "2026-11": 17.087
   },
-  "generated_at": "2026-11-26 16:32 UTC"
+  "generated_at": "2026-12-02 01:27 UTC"
 }
