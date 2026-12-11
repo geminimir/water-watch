@@ -8,7 +8,7 @@
   "capacity_hm3": 555,
   "ndwi_threshold": 0.05,
   "historical_avg_km2": 28.8,
-  "effective_baseline_km2": 14.3,
+  "effective_baseline_km2": 14.48,
   "baseline_source": "rolling-monthly",
   "readings": [
     {
@@ -89,7 +89,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.3,
       "confidence": null,
-      "pct_of_avg": 102.53828403608138,
+      "pct_of_avg": 101.25323666494043,
       "scene_id": "S2B_32SNF_20171215_0_L2A"
     },
     {
@@ -197,7 +197,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 11.5,
       "confidence": null,
-      "pct_of_avg": 17.17362422208237,
+      "pct_of_avg": 16.958398066632142,
       "scene_id": "S2B_32SNF_20181230_0_L2A"
     },
     {
@@ -305,7 +305,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.0,
       "confidence": null,
-      "pct_of_avg": 154.75141598489614,
+      "pct_of_avg": 152.81201450025893,
       "scene_id": "S2B_32SNF_20191225_1_L2A"
     },
     {
@@ -413,7 +413,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.0,
       "confidence": null,
-      "pct_of_avg": 129.64128382630585,
+      "pct_of_avg": 128.0165717244951,
       "scene_id": "S2A_32SNF_20201224_3_L2A"
     },
     {
@@ -521,7 +521,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.0,
       "confidence": null,
-      "pct_of_avg": 98.92315222711699,
+      "pct_of_avg": 97.6834110132919,
       "scene_id": "S2B_32SNF_20211214_1_L2A"
     },
     {
@@ -629,7 +629,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.0,
       "confidence": null,
-      "pct_of_avg": 84.86819103559192,
+      "pct_of_avg": 83.80459174866218,
       "scene_id": "S2A_32SNF_20221204_0_L2A"
     },
     {
@@ -737,7 +737,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.2,
       "confidence": null,
-      "pct_of_avg": 114.9080483882246,
+      "pct_of_avg": 113.46797859485586,
       "scene_id": "S2B_32SNF_20231224_0_L2A"
     },
     {
@@ -845,7 +845,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 14.4,
       "confidence": null,
-      "pct_of_avg": 79.06440109083282,
+      "pct_of_avg": 78.07353702744692,
       "scene_id": "S2B_32SNF_20241218_0_L2A"
     },
     {
@@ -953,7 +953,7 @@
       "surface_area_mndwi_km2": null,
       "cloud_pct": 0.0,
       "confidence": null,
-      "pct_of_avg": 99.99999999999999,
+      "pct_of_avg": 98.74676333505955,
       "scene_id": "S2C_32SNF_20251208_0_L2A"
     },
     {
@@ -1216,6 +1216,15 @@
       "confidence": null,
       "pct_of_avg": null,
       "scene_id": ""
+    },
+    {
+      "date": "2026-12-11",
+      "surface_area_km2": 17.518,
+      "surface_area_mndwi_km2": 17.188,
+      "cloud_pct": 0.6,
+      "confidence": 0.981,
+      "pct_of_avg": 120.95977904367341,
+      "scene_id": "S2B_32SNF_20261208_0_L2A"
     }
   ],
   "monthly_medians_km2": {
@@ -1333,7 +1342,8 @@
     "2026-08": 18.501,
     "2026-09": 18.1695,
     "2026-10": 18.081,
-    "2026-11": 17.087
+    "2026-11": 17.087,
+    "2026-12": 17.518
   },
-  "generated_at": "2026-12-06 15:21 UTC"
+  "generated_at": "2026-12-11 22:58 UTC"
 }

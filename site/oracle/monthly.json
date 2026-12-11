@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 15:21 UTC",
+  "generated_at": "2026-12-11 22:58 UTC",
   "national": {
     "2017-03": {
       "total_area_km2": 75.25,
@@ -470,8 +470,8 @@
       "dam_readings": 177
     },
     "2026-12": {
-      "total_area_km2": 97.72,
-      "dam_readings": 41
+      "total_area_km2": 142.34,
+      "dam_readings": 62
     }
   }
 }
