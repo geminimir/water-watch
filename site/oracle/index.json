@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "description": "Tunisia Water Watch verifiable data oracle. Every listed endpoint's SHA-256 is in manifest.json.",
-  "generated_at": "2026-12-11 22:58 UTC",
+  "generated_at": "2026-12-16 16:48 UTC",
   "endpoints": {
     "latest": "latest.json",
     "anomalies": "anomalies.json",
@@ -13,11 +13,11 @@
   "counts": {
     "dams": 37,
     "governorates": 24,
-    "dam_readings": 4982,
-    "governorate_readings": 3234
+    "dam_readings": 5019,
+    "governorate_readings": 3258
   },
   "coverage": {
-    "dam_history_span_days": 3571,
-    "governorate_history_span_days": 3571
+    "dam_history_span_days": 3576,
+    "governorate_history_span_days": 3576
   }
 }
