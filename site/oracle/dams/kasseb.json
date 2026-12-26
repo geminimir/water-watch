@@ -1243,6 +1243,15 @@
       "confidence": 0.602,
       "pct_of_avg": 1.4000000000000001,
       "scene_id": "S2B_32SMF_20261218_0_L2A"
+    },
+    {
+      "date": "2026-12-26",
+      "surface_area_km2": null,
+      "surface_area_mndwi_km2": null,
+      "cloud_pct": 99.6,
+      "confidence": null,
+      "pct_of_avg": null,
+      "scene_id": "S2A_32SMF_20261225_1_L2A"
     }
   ],
   "monthly_medians_km2": {
@@ -1362,5 +1371,5 @@
     "2026-11": 0.037,
     "2026-12": 0.01
   },
-  "generated_at": "2026-12-21 14:26 UTC"
+  "generated_at": "2026-12-26 12:35 UTC"
 }

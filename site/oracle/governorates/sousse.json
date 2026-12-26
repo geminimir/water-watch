@@ -1230,6 +1230,15 @@
       "cloud_pct": 0.3,
       "confidence": 0.997,
       "scene_id": "S2B_32SPE_20261215_0_L2A"
+    },
+    {
+      "date": "2026-12-26",
+      "mean_ndvi": 0.2648,
+      "mean_ndmi": -0.0723,
+      "healthy_pct": 14.77,
+      "cloud_pct": 0.3,
+      "confidence": 0.997,
+      "scene_id": "S2B_32SPE_20261215_0_L2A"
     }
   ],
   "monthly_medians_ndvi": {
@@ -1464,5 +1473,5 @@
     "2026-11": -0.10880000000000001,
     "2026-12": -0.0723
   },
-  "generated_at": "2026-12-21 14:26 UTC"
+  "generated_at": "2026-12-26 12:35 UTC"
 }
