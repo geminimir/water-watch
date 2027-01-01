@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 14:00 UTC",
+  "generated_at": "2027-01-01 14:38 UTC",
   "dams": [
     {
       "id": "zerga",
@@ -8,18 +8,18 @@
       "severity_score": 99.64285714285714,
       "band": "severe",
       "pct_of_avg": 0.7142857142857143,
-      "z_score_water": -0.974883807559687,
-      "date": "2026-12-31"
+      "z_score_water": -0.7170851590923173,
+      "date": "2027-01-01"
     },
     {
       "id": "bou-heurtma",
       "name": "Bou Heurtma",
       "name_ar": "بوهرتمة",
-      "severity_score": 98.1951871657754,
+      "severity_score": 98.67970660146699,
       "band": "severe",
-      "pct_of_avg": 3.609625668449198,
-      "z_score_water": -1.8158415339354075,
-      "date": "2026-12-31"
+      "pct_of_avg": 2.640586797066015,
+      "z_score_water": -2.864460314898175,
+      "date": "2027-01-01"
     },
     {
       "id": "mellegue",
@@ -28,8 +28,8 @@
       "severity_score": 98.36875,
       "band": "severe",
       "pct_of_avg": 3.2625,
-      "z_score_water": 1.6539773572295187,
-      "date": "2026-12-31"
+      "z_score_water": 1.9794462409336262,
+      "date": "2027-01-01"
     },
     {
       "id": "sarrat",
@@ -38,38 +38,38 @@
       "severity_score": 99.675,
       "band": "severe",
       "pct_of_avg": 0.65,
-      "z_score_water": -0.9001390194051453,
-      "date": "2026-12-31"
+      "z_score_water": -1.7004936096357135,
+      "date": "2027-01-01"
     },
     {
       "id": "siliana",
       "name": "Siliana",
       "name_ar": "سليانة",
-      "severity_score": 99.93160054719563,
+      "severity_score": 99.6774193548387,
       "band": "severe",
-      "pct_of_avg": 0.13679890560875513,
-      "z_score_water": -1.2605138003698524,
-      "date": "2026-12-31"
+      "pct_of_avg": 0.6451612903225807,
+      "z_score_water": -0.6502557336974549,
+      "date": "2027-01-01"
     },
     {
       "id": "rmil",
       "name": "Rmil",
       "name_ar": "الرميل",
-      "severity_score": 55.74688796680498,
+      "severity_score": 62.28116710875331,
       "band": "watch",
-      "pct_of_avg": 88.50622406639005,
-      "z_score_water": -0.552871782217219,
-      "date": "2026-12-31"
+      "pct_of_avg": 75.43766578249338,
+      "z_score_water": -1.0637325873985712,
+      "date": "2027-01-01"
     },
     {
       "id": "bir-mcherga",
       "name": "Bir Mcherga",
       "name_ar": "بير مشارقة",
-      "severity_score": 50.773558368495074,
+      "severity_score": 55.44239338001274,
       "band": "watch",
-      "pct_of_avg": 98.45288326300985,
-      "z_score_water": -0.281170811998982,
-      "date": "2026-12-31"
+      "pct_of_avg": 89.11521323997452,
+      "z_score_water": -0.7557710679506674,
+      "date": "2027-01-01"
     },
     {
       "id": "el-aroussia",
@@ -78,8 +78,8 @@
       "severity_score": 98.25,
       "band": "severe",
       "pct_of_avg": 3.5,
-      "z_score_water": -0.36291392215851465,
-      "date": "2026-12-31"
+      "z_score_water": 1.775083298705213,
+      "date": "2027-01-01"
     },
     {
       "id": "el-houareb",
@@ -88,8 +88,8 @@
       "severity_score": 99.85,
       "band": "severe",
       "pct_of_avg": 0.3,
-      "z_score_water": -0.5840750229064419,
-      "date": "2026-12-31"
+      "z_score_water": -0.7319139823793634,
+      "date": "2027-01-01"
     },
     {
       "id": "nebhana",
@@ -98,28 +98,28 @@
       "severity_score": 99.97142857142858,
       "band": "severe",
       "pct_of_avg": 0.05714285714285715,
-      "z_score_water": -0.29961345433559594,
-      "date": "2026-12-31"
+      "z_score_water": -0.4714045207910317,
+      "date": "2027-01-01"
     },
     {
       "id": "sidi-saad",
       "name": "Sidi Saad",
       "name_ar": "سيدي سعد",
-      "severity_score": 52.04093106938042,
+      "severity_score": 61.72484968141435,
       "band": "watch",
-      "pct_of_avg": 95.91813786123916,
-      "z_score_water": -0.3541697997073326,
-      "date": "2026-12-31"
+      "pct_of_avg": 76.5503006371713,
+      "z_score_water": -1.302047311193988,
+      "date": "2027-01-01"
     },
     {
       "id": "tessa",
       "name": "Tessa",
       "name_ar": "التساء",
-      "severity_score": 50.0,
+      "severity_score": 55.60836501901141,
       "band": "watch",
-      "pct_of_avg": 100.0,
-      "z_score_water": -0.01613171588175369,
-      "date": "2026-12-31"
+      "pct_of_avg": 88.78326996197718,
+      "z_score_water": -0.33543535893201576,
+      "date": "2027-01-01"
     },
     {
       "id": "bou-hertma-lower",
@@ -128,8 +128,8 @@
       "severity_score": 50.0,
       "band": "watch",
       "pct_of_avg": 100.0,
-      "z_score_water": 0.03911709268593433,
-      "date": "2026-12-31"
+      "z_score_water": 0.36125462322863056,
+      "date": "2027-01-01"
     },
     {
       "id": "el-breck",
@@ -138,8 +138,8 @@
       "severity_score": 97.50000000000001,
       "band": "severe",
       "pct_of_avg": 5.0,
-      "z_score_water": 1.1452255523602564,
-      "date": "2026-12-31"
+      "z_score_water": 0.9961565713218443,
+      "date": "2027-01-01"
     },
     {
       "id": "sidi-abdelmoumen",
@@ -148,8 +148,8 @@
       "severity_score": 99.50000000000001,
       "band": "severe",
       "pct_of_avg": 0.9999999999999999,
-      "z_score_water": -0.08453785033364908,
-      "date": "2026-12-31"
+      "z_score_water": -0.04858033644409083,
+      "date": "2027-01-01"
     },
     {
       "id": "el-abid",
@@ -158,8 +158,8 @@
       "severity_score": 96.5,
       "band": "severe",
       "pct_of_avg": 7.000000000000001,
-      "z_score_water": 0.6229168746384144,
-      "date": "2026-12-31"
+      "z_score_water": 0.5104426297816808,
+      "date": "2027-01-01"
     }
   ],
   "governorates": [
@@ -167,211 +167,201 @@
       "id": "tunis",
       "name": "Tunis",
       "name_ar": "تونس",
-      "severity_score": 54.081963048364635,
+      "severity_score": 54.521969078845984,
       "band": "watch",
-      "z_ndvi": -0.3182695346095119,
-      "z_ndmi": -0.34036955930193624,
-      "date": "2026-12-31"
+      "z_ndvi": -0.07554858034578713,
+      "z_ndmi": -0.838772436244165,
+      "date": "2027-01-01"
     },
     {
       "id": "ariana",
       "name": "Ariana",
       "name_ar": "أريانة",
-      "severity_score": 56.004103168892655,
+      "severity_score": 56.631283448794925,
       "band": "watch",
-      "z_ndvi": -0.4226244305806157,
-      "z_ndmi": -0.5765012917294082,
-      "date": "2026-12-31"
+      "z_ndvi": -0.39845481757447193,
+      "z_ndmi": -0.7505824397854639,
+      "date": "2027-01-01"
     },
     {
       "id": "ben-arous",
       "name": "Ben Arous",
       "name_ar": "بن عروس",
-      "severity_score": 56.21369943256091,
-      "band": "watch",
-      "z_ndvi": -0.6144207587537988,
-      "z_ndmi": -0.30155461435666286,
-      "date": "2026-12-31"
+      "severity_score": 71.44594338242015,
+      "band": "drought",
+      "z_ndvi": -1.840238608299094,
+      "z_ndmi": -1.5080702410844737,
+      "date": "2027-01-01"
     },
     {
       "id": "manouba",
       "name": "Manouba",
       "name_ar": "منوبة",
-      "severity_score": 61.6840505493991,
-      "band": "watch",
-      "z_ndvi": -0.9269200656834944,
-      "z_ndmi": -0.947730674399319,
-      "date": "2026-12-31"
+      "severity_score": 71.25784160701777,
+      "band": "drought",
+      "z_ndvi": -1.6227686691369891,
+      "z_ndmi": -1.8303917609354747,
+      "date": "2027-01-01"
     },
     {
       "id": "nabeul",
       "name": "Nabeul",
       "name_ar": "نابل",
-      "severity_score": 52.51594947761801,
+      "severity_score": 53.07804076378998,
       "band": "watch",
-      "z_ndvi": -0.3993167689444362,
-      "z_ndmi": 0.1287920596822171,
-      "date": "2026-12-31"
+      "z_ndvi": -0.12931340413196238,
+      "z_ndmi": -0.44112635605525735,
+      "date": "2027-01-01"
     },
     {
       "id": "zaghouan",
       "name": "Zaghouan",
       "name_ar": "زغوان",
-      "severity_score": 57.85545373193773,
-      "band": "watch",
-      "z_ndvi": -0.29471260535351435,
-      "z_ndmi": -0.4847898711151075,
-      "date": "2026-12-31"
+      "severity_score": 67.40556093017803,
+      "band": "drought",
+      "z_ndvi": -1.2454053756399623,
+      "z_ndmi": -1.3386050938873606,
+      "date": "2027-01-01"
     },
     {
       "id": "bizerte",
       "name": "Bizerte",
       "name_ar": "بنزرت",
-      "severity_score": 71.64922050272659,
+      "severity_score": 71.69898271909656,
       "band": "drought",
-      "z_ndvi": -0.286649142085772,
-      "z_ndmi": -0.40826691842131213,
-      "date": "2026-12-31"
+      "z_ndvi": -0.05628534655896166,
+      "z_ndmi": -0.8094574793075914,
+      "date": "2027-01-01"
     },
     {
       "id": "beja",
       "name": "Béja",
       "name_ar": "باجة",
-      "severity_score": 73.39959816029403,
+      "severity_score": 70.65335126354826,
       "band": "drought",
-      "z_ndvi": -0.45558407177253524,
-      "z_ndmi": -0.919220575947704,
-      "date": "2026-12-31"
+      "z_ndvi": -0.08100045921613935,
+      "z_ndmi": -0.5914943393365004,
+      "date": "2027-01-01"
     },
     {
       "id": "jendouba",
       "name": "Jendouba",
       "name_ar": "جندوبة",
-      "severity_score": 68.30145431927859,
-      "band": "drought",
-      "z_ndvi": -1.0909801822682348,
-      "z_ndmi": -1.3131913825178303,
-      "date": "2026-12-31"
+      "severity_score": 60.53043628060162,
+      "band": "watch",
+      "z_ndvi": -0.3194415354337487,
+      "z_ndmi": 0.12716508854548494,
+      "date": "2027-01-01"
     },
     {
       "id": "kef",
       "name": "Le Kef",
       "name_ar": "الكاف",
-      "severity_score": 64.44475264260734,
-      "band": "watch",
-      "z_ndvi": -0.6246428687151028,
-      "z_ndmi": -0.812428822470612,
-      "date": "2026-12-31"
+      "severity_score": 74.97842777668488,
+      "band": "drought",
+      "z_ndvi": -1.5809583206837343,
+      "z_ndmi": -2.049202931310644,
+      "date": "2027-01-01"
     },
     {
       "id": "siliana",
       "name": "Siliana",
       "name_ar": "سليانة",
-      "severity_score": 65.87383536237853,
-      "band": "drought",
-      "z_ndvi": 0.029380095780652166,
-      "z_ndmi": -0.4160796127559258,
-      "date": "2026-12-31"
+      "severity_score": 82.17614951124476,
+      "band": "severe",
+      "z_ndvi": -1.6718872184413336,
+      "z_ndmi": -2.5262355171603157,
+      "date": "2027-01-01"
     },
     {
       "id": "sousse",
       "name": "Sousse",
       "name_ar": "سوسة",
-      "severity_score": 63.51945320751986,
+      "severity_score": 64.65262910741077,
       "band": "watch",
-      "z_ndvi": -0.14544891212312,
-      "z_ndmi": -0.1795956595801442,
-      "date": "2026-12-31"
+      "z_ndvi": -0.25690715980924445,
+      "z_ndmi": -0.3121161864596636,
+      "date": "2027-01-01"
     },
     {
       "id": "sfax",
       "name": "Sfax",
       "name_ar": "صفاقس",
-      "severity_score": 63.518610411699626,
+      "severity_score": 64.23521315090181,
       "band": "watch",
-      "z_ndvi": -0.977602111883462,
-      "z_ndmi": -1.2546333680234818,
-      "date": "2026-12-31"
+      "z_ndvi": -1.1444129952418651,
+      "z_ndmi": -1.1294904801226109,
+      "date": "2027-01-01"
     },
     {
       "id": "kairouan",
       "name": "Kairouan",
       "name_ar": "القيروان",
-      "severity_score": 58.75308775967779,
+      "severity_score": 64.26900028449013,
       "band": "watch",
-      "z_ndvi": 0.09411649243606574,
-      "z_ndmi": -0.35459359189477263,
-      "date": "2026-12-31"
-    },
-    {
-      "id": "kasserine",
-      "name": "Kasserine",
-      "name_ar": "القصرين",
-      "severity_score": 57.39743136075166,
-      "band": "watch",
-      "z_ndvi": 0.7603755564635925,
-      "z_ndmi": 1.2087689788712772,
-      "date": "2026-12-31"
+      "z_ndvi": -0.4231506110072553,
+      "z_ndmi": -0.8217390683914936,
+      "date": "2027-01-01"
     },
     {
       "id": "sidi-bouzid",
       "name": "Sidi Bouzid",
       "name_ar": "سيدي بوزيد",
-      "severity_score": 53.3932100881979,
+      "severity_score": 51.14604729763201,
       "band": "watch",
-      "z_ndvi": -0.17771264737186127,
-      "z_ndmi": -0.4276970731957794,
-      "date": "2026-12-31"
+      "z_ndvi": 0.0033647672844439036,
+      "z_ndmi": -0.2500980356355666,
+      "date": "2027-01-01"
     },
     {
       "id": "gabes",
       "name": "Gabès",
       "name_ar": "قابس",
-      "severity_score": 60.88439247749006,
-      "band": "watch",
-      "z_ndvi": -0.8457525599729714,
-      "z_ndmi": -0.9124161285762594,
-      "date": "2026-12-31"
+      "severity_score": 68.40217229497533,
+      "band": "drought",
+      "z_ndvi": -1.5168574840299756,
+      "z_ndmi": -1.3977009495447772,
+      "date": "2027-01-01"
     },
     {
       "id": "medenine",
       "name": "Medenine",
       "name_ar": "مدنين",
-      "severity_score": 59.3457926154246,
+      "severity_score": 59.89078896865307,
       "band": "watch",
-      "z_ndvi": -0.7366969155943678,
-      "z_ndmi": -0.7659408986333014,
-      "date": "2026-12-31"
+      "z_ndvi": -0.8342025891148191,
+      "z_ndmi": -0.7196973314546208,
+      "date": "2027-01-01"
     },
     {
       "id": "tataouine",
       "name": "Tataouine",
       "name_ar": "تطاوين",
-      "severity_score": 59.579826030009066,
+      "severity_score": 60.94267597345893,
       "band": "watch",
-      "z_ndvi": -0.6830156327099757,
-      "z_ndmi": -0.9053368318853067,
-      "date": "2026-12-31"
+      "z_ndvi": -0.8196272632858926,
+      "z_ndmi": -0.9683921021947517,
+      "date": "2027-01-01"
     },
     {
       "id": "gafsa",
       "name": "Gafsa",
       "name_ar": "قفصة",
-      "severity_score": 56.60952171813411,
+      "severity_score": 60.85155614370878,
       "band": "watch",
-      "z_ndvi": -0.7525574856052595,
-      "z_ndmi": -0.15576882385984467,
-      "date": "2026-12-31"
+      "z_ndvi": -2.045002799282944,
+      "z_ndmi": 1.0933393548136996,
+      "date": "2027-01-01"
     },
     {
       "id": "tozeur",
       "name": "Tozeur",
       "name_ar": "توزر",
-      "severity_score": 63.43771369582466,
+      "severity_score": 61.38417387223008,
       "band": "watch",
-      "z_ndvi": -1.189182755549109,
-      "z_ndmi": -0.8847409958607457,
-      "date": "2026-12-31"
+      "z_ndvi": -1.0760992954916386,
+      "z_ndmi": -0.6351249335896834,
+      "date": "2027-01-01"
     }
   ]
 }

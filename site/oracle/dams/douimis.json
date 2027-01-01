@@ -8,7 +8,7 @@
   "capacity_hm3": 4,
   "ndwi_threshold": 0.05,
   "historical_avg_km2": 0.5,
-  "effective_baseline_km2": 19.97,
+  "effective_baseline_km2": 19.61,
   "baseline_source": "rolling-monthly",
   "readings": [
     {
@@ -1270,6 +1270,15 @@
       "confidence": null,
       "pct_of_avg": null,
       "scene_id": ""
+    },
+    {
+      "date": "2027-01-01",
+      "surface_area_km2": null,
+      "surface_area_mndwi_km2": null,
+      "cloud_pct": null,
+      "confidence": null,
+      "pct_of_avg": null,
+      "scene_id": ""
     }
   ],
   "monthly_medians_km2": {
@@ -1392,5 +1401,5 @@
     "2026-11": 20.419,
     "2026-12": 18.91
   },
-  "generated_at": "2026-12-31 14:00 UTC"
+  "generated_at": "2027-01-01 14:38 UTC"
 }

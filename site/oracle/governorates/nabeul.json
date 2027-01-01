@@ -1248,6 +1248,15 @@
       "cloud_pct": null,
       "confidence": null,
       "scene_id": ""
+    },
+    {
+      "date": "2027-01-01",
+      "mean_ndvi": null,
+      "mean_ndmi": null,
+      "healthy_pct": null,
+      "cloud_pct": null,
+      "confidence": null,
+      "scene_id": ""
     }
   ],
   "monthly_medians_ndvi": {
@@ -1480,5 +1489,5 @@
     "2026-10": -0.0662,
     "2026-11": -0.0524
   },
-  "generated_at": "2026-12-31 14:00 UTC"
+  "generated_at": "2027-01-01 14:38 UTC"
 }
